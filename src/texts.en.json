@@ -1,0 +1,70 @@
+{
+  "lang": "en",
+  "locale": "en_GB",
+  "title": "ShieldCastle Labs · Small apps and tools that hold up",
+  "description": "ShieldCastle Labs is Søren Skjoldborg's one-person software company in Denmark. It makes small apps and tools, tested before you see them.",
+  "skip": "Skip to the content",
+  "otherLanguage": "Dansk",
+  "nav": { "label": "Main", "products": "Products", "approach": "How I work", "about": "About", "contact": "Contact" },
+  "hero": {
+    "title": "Small apps and tools that hold up.",
+    "lede": "I'm Søren, and ShieldCastle Labs is my one-person software company in Denmark. I build things that do one job, and I test them before you see them.",
+    "primary": "See what I've built",
+    "secondary": "Write to me",
+    "markAlt": "A castle built from rounded white blocks, with one teal block on the center tower."
+  },
+  "products": {
+    "title": "What I've built",
+    "fines": {
+      "status": "On the App Store and Google Play",
+      "text": "Fines, match fees, squads and line-ups for amateur football teams. Players propose fines on teammates, the fines judge approves with one tap, and it all lands on the leaderboard.",
+      "note": "Free, with no ads. In Danish and English.",
+      "link": "Visit thefinesbox.com",
+      "appleAlt": "Download The Fines Box on the App Store",
+      "googleAlt": "Get The Fines Box on Google Play",
+      "homeAlt": "The Fines Box: the home screen for the team Demo FC.",
+      "boardAlt": "The Fines Box: the season's leaderboard with a podium."
+    },
+    "groceries": {
+      "status": "Coming to the App Store",
+      "text": "A shared shopping list for the household, in the order you walk through the store. Write it at home and check it off as you go, with or without signal.",
+      "note": "For iPhone. In Danish and English.",
+      "demoLabel": "Example of a list, sorted by where things are in the store",
+      "demo": [
+        { "heading": "Fruit and vegetables", "items": [["Bananas", ""], ["Potatoes", "1 kg"]] },
+        { "heading": "Bread", "items": [["Rye bread", ""]] },
+        { "heading": "Dairy", "items": [["Milk", "2 l"], ["Eggs", ""]] }
+      ]
+    },
+    "excel": {
+      "status": "Not released yet",
+      "text": "An Excel add-in for people who live in pivot tables. It gives pivots formats and colours that survive a refresh, and it can tell you why a lookup fails.",
+      "note": "For Excel on Windows.",
+      "demoLabel": "Some of the buttons in the add-in"
+    }
+  },
+  "approach": {
+    "title": "How I work",
+    "items": [
+      { "title": "One job each", "text": "Every product has one clear purpose. If a feature doesn't help with that, I leave it out." },
+      { "title": "Tested before you see it", "text": "I build with Claude, Anthropic's AI, and then check the result against real use. Nothing ships just because it runs." },
+      { "title": "A person answers", "text": "There's no support queue. You write to me, and I read every message myself." }
+    ]
+  },
+  "about": {
+    "title": "Who's behind it",
+    "text": [
+      "I'm Søren Skjoldborg. I've spent more than 15 years in Finance, building the systems and processes that other people base their decisions on. That taught me to care about the parts nobody sees.",
+      "The logo is a castle of 20 solid blocks with one beacon on top. The blocks are the careful work. The beacon is the person keeping watch, and that's me."
+    ]
+  },
+  "contact": {
+    "title": "Write to me",
+    "text": "Tell me about a bug, an idea, or something you do every week that a small tool could do for you."
+  },
+  "footer": {
+    "place": "Denmark",
+    "privacy": "This website uses no cookies and no tracking. It's hosted on GitHub Pages, and GitHub can see visitors' IP addresses."
+  },
+  "notFound": { "title": "There's nothing here", "text": "The page may have moved, or the address has a typo.", "link": "Go to the front page" }
+}

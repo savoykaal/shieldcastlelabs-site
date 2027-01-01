@@ -1,0 +1,70 @@
+{
+  "lang": "da",
+  "locale": "da_DK",
+  "title": "ShieldCastle Labs · Små apps og værktøjer, der holder",
+  "description": "ShieldCastle Labs er Søren Skjoldborgs enmandsfirma i Danmark. Det laver små apps og værktøjer, der er testet, før du ser dem.",
+  "skip": "Gå til indholdet",
+  "otherLanguage": "English",
+  "nav": { "label": "Hovedmenu", "products": "Produkter", "approach": "Sådan arbejder jeg", "about": "Om", "contact": "Kontakt" },
+  "hero": {
+    "title": "Små apps og værktøjer, der holder.",
+    "lede": "Jeg hedder Søren, og ShieldCastle Labs er mit enmandsfirma i Danmark. Jeg bygger ting, der løser én opgave, og jeg tester dem, før du ser dem.",
+    "primary": "Se, hvad jeg har bygget",
+    "secondary": "Skriv til mig",
+    "markAlt": "En borg bygget af afrundede hvide blokke med én turkis blok på det midterste tårn."
+  },
+  "products": {
+    "title": "Det har jeg bygget",
+    "fines": {
+      "status": "I App Store og Google Play",
+      "text": "Bøder, kampgebyrer, trupper og opstillinger for amatørfodboldhold. Spillerne foreslår bøder til holdkammerater, bødedommeren godkender med ét tryk, og det hele lander på ranglisten.",
+      "note": "Gratis og uden reklamer. På dansk og engelsk.",
+      "link": "Besøg thefinesbox.com",
+      "appleAlt": "Hent The Fines Box i App Store",
+      "googleAlt": "Nu på Google Play: The Fines Box",
+      "homeAlt": "The Fines Box: forsiden for holdet Demo FC.",
+      "boardAlt": "The Fines Box: sæsonens rangliste med podie."
+    },
+    "groceries": {
+      "status": "På vej til App Store",
+      "text": "En fælles indkøbsliste til husstanden i den rækkefølge, I går gennem butikken. Skriv den hjemme, og kryds af undervejs, med eller uden signal.",
+      "note": "Til iPhone. På dansk og engelsk.",
+      "demoLabel": "Eksempel på en liste, sorteret efter hvor varerne står i butikken",
+      "demo": [
+        { "heading": "Frugt og grønt", "items": [["Bananer", ""], ["Kartofler", "1 kg"]] },
+        { "heading": "Brød", "items": [["Rugbrød", ""]] },
+        { "heading": "Mejeri", "items": [["Mælk", "2 l"], ["Æg", ""]] }
+      ]
+    },
+    "excel": {
+      "status": "Ikke udgivet endnu",
+      "text": "En tilføjelse til Excel for folk, der lever i pivottabeller. Den giver pivottabeller formater og farver, der overlever en opdatering, og den kan fortælle dig, hvorfor et opslag fejler.",
+      "note": "Til Excel på Windows. Knapperne er på engelsk.",
+      "demoLabel": "Nogle af knapperne i tilføjelsen"
+    }
+  },
+  "approach": {
+    "title": "Sådan arbejder jeg",
+    "items": [
+      { "title": "Én opgave til hvert produkt", "text": "Hvert produkt har ét klart formål. Hvis en funktion ikke hjælper med det, lader jeg den ligge." },
+      { "title": "Testet, før du ser det", "text": "Jeg bygger med Claude, Anthropics AI, og tjekker bagefter resultatet mod virkelig brug. Intet bliver udgivet, bare fordi det kører." },
+      { "title": "Et menneske svarer", "text": "Der er ingen supportkø. Du skriver til mig, og jeg læser selv alle beskeder." }
+    ]
+  },
+  "about": {
+    "title": "Hvem står bag?",
+    "text": [
+      "Jeg hedder Søren Skjoldborg. Jeg har arbejdet mere end 15 år i Finance og bygget de systemer og processer, som andre træffer beslutninger ud fra. Det har lært mig at gøre mig umage med det, ingen ser.",
+      "Logoet er en borg af 20 solide blokke med ét fyrtårn på toppen. Blokkene er det grundige arbejde. Fyrtårnet er mennesket, der holder vagt, og det er mig."
+    ]
+  },
+  "contact": {
+    "title": "Skriv til mig",
+    "text": "Fortæl om en fejl, en idé eller noget, du gør hver uge, som et lille værktøj kunne gøre for dig."
+  },
+  "footer": {
+    "place": "Danmark",
+    "privacy": "Hjemmesiden bruger ingen cookies og ingen sporing. Den ligger på GitHub Pages, og GitHub kan se besøgendes IP-adresser."
+  },
+  "notFound": { "title": "Her er ikke noget", "text": "Siden kan være flyttet, eller der er en slåfejl i adressen.", "link": "Gå til forsiden" }
+}
